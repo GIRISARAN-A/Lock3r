@@ -1,0 +1,36 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor configs
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Backup / temp files
+*.bak
+*.swp
+*.tmp
+
+# Sensitive files (VERY IMPORTANT)
+*.key
+*.pem
+*.secret
+passwords.txt
+
+# Tool outputs (optional – adjust to your tool)
+output/
+results/
+reports/
