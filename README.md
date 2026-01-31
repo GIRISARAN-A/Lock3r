@@ -1,34 +1,20 @@
-## lock3r - An Folder Locking Tool  
+# lock3r - A Locker for Folder
 
+![Lock3r Demo](images/demo.jpg)
 
-
-
-   ![Lock3r Demo](images/demo.jpg)
-
-
-
-
-**What This Tool Does (Simple)**
-
- • Lock a folder
- • Protect it with a password
- • Hide files (rename + permissions)
- • Unlock only with correct password
- • Log failed access attempts
+## Description
+> lock3r is a Linux command-line tool to lock folders using password protection.  
+> It hides files, enforces permissions, and logs failed access attempts.
 
 **Audience:**
+- Linux users
+- Penetration testers
+- Cybersecurity learners
 
-• Normal Linux users
-• Penetration testers
-• Cybersecurity learners
+**Language:** Python (CLI)  
+**OS:** Linux (Kali / Ubuntu / Arch)
 
-**Language**: Python (CLI)
-**OS**: Linux (Kali / Ubuntu / Arch)
-
-
-# Secure CLI File Locker
-
-A Linux command-line tool to lock folders using password protection.
+---
 
 ## Features
 - Password-protected folders
@@ -36,14 +22,42 @@ A Linux command-line tool to lock folders using password protection.
 - Permission hardening
 - Access attempt logging
 
+---
+
+## Clone Repository
+```bash
+git clone https://github.com/GIRISARAN-A/Lock3r.git
+```
+
+```bash
+cd Lock3r
+```
+
+---
+
 ## Installation
 ```bash
-   chmod +x install.sh
-   ./install.sh
+chmod +x install.sh
 ```
+
+```bash
+./install.sh
+```
+
+---
 
 ## Usage
 ```bash
-     lock3r lock secret_folder
-     lock3r unlock secret_folder
-    
+lock3r lock secret_folder
+```
+
+```bash
+lock3r unlock secret_folder
+```
+
+> ⚠️ **Note:** Use the **same password** for all folders to avoid losing access.
+
+---
+
+## License
+MIT License
