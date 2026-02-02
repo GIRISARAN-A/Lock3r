@@ -33,7 +33,6 @@ git clone https://github.com/GIRISARAN-A/Lock3r.git
 cd Lock3r
 ```
 
----
 
 ## Installation
 ```bash
@@ -43,8 +42,6 @@ chmod +x install.sh
 ```bash
 ./install.sh
 ```
-
----
 
 ## Usage
 ```bash
