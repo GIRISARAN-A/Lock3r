@@ -14,15 +14,12 @@
 **Language:** Python (CLI)  
 **OS:** Linux (Kali / Ubuntu / Arch)
 
----
 
 ## Features
 - Password-protected folders
 - Hidden file names
 - Permission hardening
 - Access attempt logging
-
----
 
 ## Clone Repository
 ```bash
@@ -54,7 +51,6 @@ lock3r unlock secret_folder
 
 > ⚠️ **Note:** Use the **same password** for all folders to avoid losing access.
 
----
 
 ## License
 MIT License
